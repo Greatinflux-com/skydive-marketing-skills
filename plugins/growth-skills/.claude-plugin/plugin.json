@@ -1,0 +1,11 @@
+{
+  "name": "growth-skills",
+  "description": "Copywriting, CRO, email, launch, pricing, social and other growth marketing skills",
+  "version": "0.1.0",
+  "author": {
+    "name": "Corey Haines",
+    "url": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT"
+}

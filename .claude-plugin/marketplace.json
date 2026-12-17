@@ -1,0 +1,10 @@
+{
+  "name": "greatinflux",
+  "owner": { "name": "GreatInflux", "url": "https://greatinflux.com" },
+  "metadata": { "description": "Marketing skills and AI marketing agents: SEO, AEO, GEO, GA4, Google Search Console, ads, copy and growth", "version": "0.1.0" },
+  "plugins": [
+    { "name": "marketing", "source": "./plugins/marketing", "description": "SEO, AEO, GEO, GA4 and Search Console skills, screen tasks for ChatGPT Skydive, and two marketing agents, by GreatInflux" },
+    { "name": "growth-skills", "source": "./plugins/growth-skills", "description": "Copywriting, CRO, email, launch, pricing and other growth skills, by Corey Haines (MIT)" },
+    { "name": "ads-analytics-skills", "source": "./plugins/ads-analytics-skills", "description": "Paid ads audits, attribution, reporting and AI visibility skills, by Ryze AI (MIT, adapted)" }
+  ]
+}

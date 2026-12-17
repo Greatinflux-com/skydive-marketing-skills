@@ -1,0 +1,10 @@
+{
+  "name": "marketing",
+  "description": "Marketing skills and agents by GreatInflux: SEO, AEO, GEO, GA4 and Google Search Console analysis, and screen tasks for ChatGPT Skydive. Includes the GreatInflux GA4 and Search Console MCP server.",
+  "version": "0.1.0",
+  "author": { "name": "GreatInflux", "url": "https://greatinflux.com" },
+  "homepage": "https://audit.greatinflux.com",
+  "repository": "https://github.com/Greatinflux-com/skydive-marketing-skills",
+  "license": "MIT",
+  "keywords": ["marketing", "seo", "aeo", "geo", "ga4", "google-search-console", "mcp", "skydive"]
+}

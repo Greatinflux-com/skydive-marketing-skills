@@ -1,0 +1,11 @@
+{
+  "name": "ads-analytics-skills",
+  "description": "Google, Meta, LinkedIn, TikTok, Microsoft and Reddit Ads audits, attribution, reporting and AI visibility skills",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
+  },
+  "repository": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "license": "MIT"
+}
